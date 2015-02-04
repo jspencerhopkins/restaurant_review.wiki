@@ -1,3 +1,0 @@
-02.03.15 -- 8:56pm
-
-I could not for the life of me figure out of to get the users I created in a User table to show up in a select option in the create a review form.  So I had to modify to allow review to input any name.  Sad, but working code is better than broken code...
